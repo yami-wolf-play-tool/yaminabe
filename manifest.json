@@ -1,0 +1,11 @@
+{
+  "name": "闇鍋人狼",
+  "short_name": "闇鍋人狼",
+  "description": "5〜6人・スマホ1台・オフライン対応のGM不要人狼ゲーム",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117"
+}
